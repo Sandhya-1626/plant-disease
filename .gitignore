@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+dataset village plant/
+temp_query.jpg
+.streamlit/
+scripts/
